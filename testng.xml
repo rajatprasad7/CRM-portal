@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+<listeners>
+<listener class-name="Utilis.Extent"></listener>
+
+</listeners>
+  <test thread-count="5" name="Test">
+    <classes>
+    
+      <class name="Testcase.LoginTest"/>
+      <class name="Testcase.ContectTest"/>
+      <class name="Testcase.CreateAccountTest"></class>
+      <class name="Testcase.DocumentTest"></class>
+      <class name="Testcase.LeadTest"></class>
+      <class name="Testcase.OpportunitiesTest"></class>
+      <class name="Testcase.TaskTest"></class>
+      <class name="Testcase.CallTest"></class>
+  
+  
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
+  

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-20T22:17:25 IST" name="Suite" finished-at="2026-06-20T22:18:40 IST" duration-ms="74656">
+    <groups>
+    </groups>
+    <test started-at="2026-06-20T22:17:25 IST" name="Test" finished-at="2026-06-20T22:18:40 IST" duration-ms="74656">
+      <class name="Testcase.DocumentTest">
+        <test-method signature="Test2(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Testcase.DocumentTest@7c6908d7]" started-at="2026-06-20T22:18:01 IST" name="Test2" data-provider="DataPro" finished-at="2026-06-20T22:18:08 IST" duration-ms="7048" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[C:\Users\rajat\eclipse-workspace\ProjectAlpha\test_file.txt]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Komalf]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[234d]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[30-May-2026]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test2 -->
+      </class> <!-- Testcase.DocumentTest -->
+      <class name="Testcase.CallTest">
+        <test-method signature="test1(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Testcase.CallTest@4d1c00d0]" started-at="2026-06-20T22:18:30 IST" name="test1" data-provider="DataPro" finished-at="2026-06-20T22:18:38 IST" duration-ms="8312" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[23/05/2323]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[23.0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[komal]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+      </class> <!-- Testcase.CallTest -->
+      <class name="Testcase.CreateAccountTest">
+        <test-method signature="Account2(java.lang.String)[pri:0, instance:Testcase.CreateAccountTest@198b6731]" started-at="2026-06-20T22:17:55 IST" name="Account2" data-provider="DataPro" finished-at="2026-06-20T22:18:01 IST" duration-ms="6263" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Rajat prasad]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Account2 -->
+      </class> <!-- Testcase.CreateAccountTest -->
+      <class name="Testcase.ContectTest">
+        <test-method signature="Test3(java.lang.String)[pri:0, instance:Testcase.ContectTest@3857f613]" started-at="2026-06-20T22:17:47 IST" name="Test3" data-provider="DataPro" finished-at="2026-06-20T22:17:55 IST" duration-ms="7128" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Komal]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test3 -->
+      </class> <!-- Testcase.ContectTest -->
+      <class name="Testcase.TaskTest">
+        <test-method signature="Task1(java.lang.String)[pri:0, instance:Testcase.TaskTest@79079097]" started-at="2026-06-20T22:18:22 IST" name="Task1" data-provider="DataPro" finished-at="2026-06-20T22:18:29 IST" duration-ms="7013" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[RAJA bhaiya]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Task1 -->
+      </class> <!-- Testcase.TaskTest -->
+      <class name="Testcase.LoginTest">
+        <test-method is-config="true" signature="browser()[pri:0, instance:Testcase.LoginTest@62ddbd7e]" started-at="2026-06-20T22:17:26 IST" name="browser" finished-at="2026-06-20T22:17:31 IST" duration-ms="4905" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browser -->
+        <test-method signature="LoginTest(java.lang.String,java.lang.String)[pri:0, instance:Testcase.LoginTest@62ddbd7e]" started-at="2026-06-20T22:17:35 IST" name="LoginTest" data-provider="DataPro" finished-at="2026-06-20T22:17:47 IST" duration-ms="12479" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[will]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[will]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Testcase.LoginTest@62ddbd7e]" started-at="2026-06-20T22:18:38 IST" name="tearDown" finished-at="2026-06-20T22:18:40 IST" duration-ms="2081" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Testcase.LoginTest -->
+      <class name="Testcase.LeadTest">
+        <test-method signature="Leadc(java.lang.String)[pri:0, instance:Testcase.LeadTest@3c9754d8]" started-at="2026-06-20T22:18:08 IST" name="Leadc" data-provider="DataPro" finished-at="2026-06-20T22:18:15 IST" duration-ms="6438" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Earing]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Leadc -->
+      </class> <!-- Testcase.LeadTest -->
+      <class name="Testcase.OpportunitiesTest">
+        <test-method signature="Opr1(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Testcase.OpportunitiesTest@3bf7ca37]" started-at="2026-06-20T22:18:15 IST" name="Opr1" data-provider="DataPro" finished-at="2026-06-20T22:18:22 IST" duration-ms="7212" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Rajat]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Rajat prasa]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[25-Jun-2026]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[123.0]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[bhidra]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Opr1 -->
+      </class> <!-- Testcase.OpportunitiesTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
